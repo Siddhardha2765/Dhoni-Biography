@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Example</title>
+</head>
+<body>
+    <h2>Registration Form</h2>
+    <form action="login.html" method="post">
+        <p><input type="text" name="name" placeholder="Enter Name"/></p>
+        <p><input type="email" name="email" placeholder="Enter Email"/></p>
+        <p><input type="password" name="password" placeholder="Enter Password"/></p>
+        <p><input type="tel" name="mobile" placeholder="Enter Mobile Number"/></p>
+        <p><input type="date" name="dob"/></p>
+        
+        <p>
+            Gender:
+            <input type="radio" name="gender" value="male" id="male" />
+            <label for="male">Male</label>
+            <input type="radio" name="gender" value="female" id="female" />
+            <label for="female">Female</label>
+        </p>
+
+        <p>
+            <select name="city">
+                <option value="">Select your City</option>
+                <option value="vijayawada">Vijayawada</option>
+                <option value="hyderabad">Hyderabad</option>
+                <option value="bengaluru">Bengaluru</option>
+            </select>
+        </p>
+
+        <p><textarea name="address" placeholder="Enter the Address"></textarea></p>
+
+        <p><input type="file" name="profile_pic" /></p>
+
+        <p><button type="submit">Submit</button></p>
+    </form>
+</body>
+</html>
